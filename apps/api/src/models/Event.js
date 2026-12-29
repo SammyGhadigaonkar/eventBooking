@@ -27,6 +27,9 @@ const eventSchema = new mongoose.Schema(
 
 eventSchema.index({ status: 1, isFeatured: 1, deletedAt: 1 });
 eventSchema.index({ status: 1, isPopular: 1, deletedAt: 1 });
-eventSchema.index({ title: 'text', summary: 'text', tags: 'text' });
+eventSchema.index(
+  { title: 'text', summary: 'text', tags: 'text' },
+  { language_override: 'searchLanguage' },
+);
 
 export const Event = mongoose.model('Event', eventSchema);
