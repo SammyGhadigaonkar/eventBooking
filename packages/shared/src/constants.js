@@ -1,0 +1,61 @@
+export const ROLES = Object.freeze({
+  USER: 'USER',
+  ADMIN: 'ADMIN',
+});
+
+export const USER_STATUS = Object.freeze({
+  ACTIVE: 'ACTIVE',
+  SUSPENDED: 'SUSPENDED',
+});
+
+export const EVENT_STATUS = Object.freeze({
+  DRAFT: 'DRAFT',
+  PUBLISHED: 'PUBLISHED',
+  CANCELLED: 'CANCELLED',
+  COMPLETED: 'COMPLETED',
+});
+
+export const EVENT_MODES = Object.freeze({
+  OFFLINE: 'OFFLINE',
+  ONLINE: 'ONLINE',
+  HYBRID: 'HYBRID',
+});
+
+export const SESSION_STATUS = Object.freeze({
+  OPEN: 'OPEN',
+  SOLD_OUT: 'SOLD_OUT',
+  CANCELLED: 'CANCELLED',
+  COMPLETED: 'COMPLETED',
+});
+
+export const BOOKING_STATUS = Object.freeze({
+  PENDING_PAYMENT: 'PENDING_PAYMENT',
+  CONFIRMED: 'CONFIRMED',
+  CANCELLED: 'CANCELLED',
+  EXPIRED: 'EXPIRED',
+  REFUNDED: 'REFUNDED',
+});
+
+export const PAYMENT_STATUS = Object.freeze({
+  INITIATED: 'INITIATED',
+  PENDING: 'PENDING',
+  SUCCEEDED: 'SUCCEEDED',
+  FAILED: 'FAILED',
+  REFUNDED: 'REFUNDED',
+  PARTIALLY_REFUNDED: 'PARTIALLY_REFUNDED',
+  RECONCILIATION_REQUIRED: 'RECONCILIATION_REQUIRED',
+});
+
+export const REFUND_STATUS = Object.freeze({
+  PENDING: 'PENDING',
+  SUCCEEDED: 'SUCCEEDED',
+  FAILED: 'FAILED',
+});
+
+export const TICKET_STATUS = Object.freeze({
+  VALID: 'VALID',
+  USED: 'USED',
+  CANCELLED: 'CANCELLED',
+});
+
+export const DEFAULT_CURRENCY = 'INR';
